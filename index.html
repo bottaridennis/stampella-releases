@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pistakio · Scarica</title>
+<meta name="description" content="Pistakio: avanzamento dei progetti video, storyboard, pianificazione e strumenti per chi produce corsi. Per Windows.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#">
+    <svg class="mark" viewBox="13 11 66 66" aria-hidden="true"><path d="M22 72V29a9 9 0 0 1 9-9h24a16 16 0 0 1 0 32H22" fill="none" stroke="var(--logo-a)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="34" y="32" width="9" height="8" rx="2" fill="var(--logo-a)"/><rect x="48" y="32" width="13" height="8" rx="2" fill="var(--logo-b)"/></svg>
+    <span>Pistakio</span>
+  </a>
+  <nav><a href="#novita">Devlog</a><a href="#versioni">Versioni</a>
+    <button id="theme" class="ghost" aria-label="Cambia tema" title="Cambia tema"></button></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="eyebrow">Per Windows 10 e 11</div>
+    <h1>Tieni il passo dei tuoi progetti video.</h1>
+    <p class="lead">Avanzamento di ogni elemento, storyboard, pianificazione, timer e tutti gli strumenti per produrre corsi: PPT in Camtasia, PDF, trascrizioni, confronti e report. In un’unica app.</p>
+    <div class="cta">
+      <a id="dl-setup" class="btn primary" href="https://github.com/bottaridennis/stampella-releases/releases/latest">Scarica Pistakio</a>
+      <a id="dl-portable" class="btn" href="https://github.com/bottaridennis/stampella-releases/releases/latest">Versione portatile</a>
+    </div>
+    <div id="latest-info" class="faint">Ultima versione</div>
+    <div class="feats">
+      <div class="card"><b>Avanzamento</b><span>Matrice dei passaggi, spunte automatiche dai file, percentuali e ritardi.</span></div>
+      <div class="card"><b>Pianificazione</b><span>Fasi, scadenze, calendario, ferie e lavoro a blocchi.</span></div>
+      <div class="card"><b>Strumenti</b><span>PPT in Camtasia, PDF Toolkit, Trascrivi, Confronta file e altri.</span></div>
+      <div class="card"><b>Si aggiorna da sola</b><span>Le nuove versioni arrivano in automatico, senza reinstallare.</span></div>
+    </div>
+  </section>
+
+  <section id="novita">
+    <h2>Devlog</h2>
+    <p class="faint">Cosa cambia, versione dopo versione.</p>
+    <div id="devlog" class="log"></div>
+  </section>
+
+  <section id="versioni">
+    <h2>Tutte le versioni</h2>
+    <p class="faint">Di solito basta l’ultima: Pistakio si aggiorna da solo.</p>
+    <div class="card table-wrap"><table>
+      <thead><tr><th>Versione</th><th>Data</th><th>Installer</th><th>Portatile</th></tr></thead>
+      <tbody id="versions"><tr><td colspan="4" class="faint">Carico le versioni…</td></tr></tbody>
+    </table></div>
+  </section>
+</main>
+
+<footer class="faint">Pistakio · i file vengono scaricati da <a href="https://github.com/bottaridennis/stampella-releases/releases">GitHub</a></footer>
+<script src="app.js"></script>
+</body>
+</html>

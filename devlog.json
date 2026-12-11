@@ -1,0 +1,170 @@
+[
+  {
+    "version": "1.29.2",
+    "date": "2026-12-11",
+    "title": "Pagina di download e progetto di esempio",
+    "notes": [
+      "Nuova pagina web per scaricare Pistakio, con tutte le versioni e questo devlog.",
+      "Il progetto di esempio è un corso finto, pronto da esplorare."
+    ]
+  },
+  {
+    "version": "1.29.1",
+    "date": "2026-12-11",
+    "title": "Gli strumenti si vestono da Pistakio",
+    "notes": [
+      "PPT in Camtasia, Confronta file, PDF Toolkit e Trascrivi prendono colori, caratteri e angoli di Pistakio.",
+      "Cambiano insieme a Pistakio: tema chiaro o scuro e le quattro grafiche (Classica, Editoriale, Studio, Morbida)."
+    ]
+  },
+  {
+    "version": "1.29.0",
+    "date": "2026-12-11",
+    "title": "Tutti gli strumenti dentro Pistakio",
+    "notes": [
+      "Nuovo gruppo Strumenti nella barra laterale.",
+      "Confronta file: testi, immagini, documenti, Excel e cartelle a confronto.",
+      "PDF Toolkit: unisci, dividi, organizza, ruota, numera e comprimi i PDF, senza internet.",
+      "Trascrivi: sottotitoli da audio e video con whisper, direttamente sul PC.",
+      "Report video: durata e dimensione di tutti i video e gli audio di una cartella.",
+      "Rinomina file: rinomina una cartella intera da un elenco Excel, con anteprima e annulla.",
+      "Tempo di lettura: quanto dura la lettura di un testo, di un Word o di un Excel."
+    ]
+  },
+  {
+    "version": "1.28.0",
+    "date": "2026-12-11",
+    "title": "PPT in Camtasia",
+    "notes": [
+      "Da una presentazione PowerPoint nasce un progetto Camtasia, con livelli e animazioni.",
+      "Dall’elemento di un progetto: trova da solo il PowerPoint e il modello giusti e collega il risultato."
+    ]
+  },
+  {
+    "version": "1.27.1",
+    "date": "2026-12-11",
+    "title": "Allineamenti",
+    "notes": [
+      "Spunte, trattini e icone delle pagine Oggi e Impostazioni allineati meglio."
+    ]
+  },
+  {
+    "version": "1.27.0",
+    "date": "2026-12-11",
+    "title": "Spunte automatiche dai file",
+    "notes": [
+      "Quando compare l’audio di un video si spunta da sola la casella Audio.",
+      "Quando compare l’esportato si spuntano l’esportazione e tutti i passaggi prima.",
+      "Si può annullare e spegnere dalle Impostazioni."
+    ]
+  },
+  {
+    "version": "1.26.0",
+    "date": "2026-12-11",
+    "title": "Stampella diventa Pistakio",
+    "notes": [
+      "Nuovo nome e nuovo logo. I dati restano quelli di prima."
+    ]
+  },
+  {
+    "version": "1.25.0",
+    "date": "2026-12-11",
+    "title": "Timer automatico con Camtasia",
+    "notes": [
+      "Il timer parte quando apri un progetto Camtasia di un elemento.",
+      "La ricerca trova anche dentro tutti i testi dello storyboard."
+    ]
+  },
+  {
+    "version": "1.24.0",
+    "date": "2026-12-11",
+    "title": "Revisione grafica",
+    "notes": [
+      "Allineamenti e spaziature più regolari in tutte le pagine."
+    ]
+  },
+  {
+    "version": "1.23.0",
+    "date": "2026-12-10",
+    "title": "Aggiornamenti nelle Impostazioni",
+    "notes": [
+      "Nuova sezione Aggiornamenti con il pulsante Cerca aggiornamenti."
+    ]
+  },
+  {
+    "version": "1.22.0",
+    "date": "2026-12-10",
+    "title": "Matrice e menu",
+    "notes": [
+      "Intestazioni della matrice a icone o a testo.",
+      "Menu con il tasto destro su elementi, gruppi e progetti."
+    ]
+  },
+  {
+    "version": "1.21.0",
+    "date": "2026-12-10",
+    "title": "Barra laterale richiudibile",
+    "notes": [
+      "La barra laterale si chiude con Ctrl+B.",
+      "Margini più stretti, più spazio per il lavoro."
+    ]
+  },
+  {
+    "version": "1.20.1",
+    "date": "2026-12-10",
+    "title": "Audio dei progetti Camtasia",
+    "notes": [
+      "L’audio dentro un progetto Camtasia conta solo per il suo elemento."
+    ]
+  },
+  {
+    "version": "1.20.0",
+    "date": "2026-12-10",
+    "title": "Pesi dei passaggi, unione degli elementi",
+    "notes": [
+      "Ogni progetto può dare un peso diverso ai passaggi.",
+      "Gli elementi si possono unire e separare."
+    ]
+  },
+  {
+    "version": "1.19.1",
+    "date": "2026-12-10",
+    "title": "Durata reale nello storyboard",
+    "notes": [
+      "Una barra mostra la durata reale dei video accanto a quella stimata."
+    ]
+  },
+  {
+    "version": "1.19.0",
+    "date": "2026-12-10",
+    "title": "Spunte a cascata e rinomina guidata",
+    "notes": [
+      "Spuntare un passaggio spunta anche quelli prima.",
+      "Rinomina guidata dei file col codice dell’elemento."
+    ]
+  },
+  {
+    "version": "1.18.1",
+    "date": "2026-12-10",
+    "title": "File chiamati col codice",
+    "notes": [
+      "I file vengono riconosciuti dal codice dell’elemento, anche in sottocartelle più profonde."
+    ]
+  },
+  {
+    "version": "1.18.0",
+    "date": "2026-12-10",
+    "title": "Tre nuove grafiche",
+    "notes": [
+      "Oltre alla Classica: Editoriale, Studio e Morbida, ognuna chiara e scura."
+    ]
+  },
+  {
+    "version": "1.17.0",
+    "date": "2026-12-10",
+    "title": "Aggiornamento automatico",
+    "notes": [
+      "L’app si aggiorna da sola scaricando le nuove versioni da GitHub."
+    ]
+  }
+]
